@@ -81,19 +81,6 @@
 
 ---
 
-## 📊 GitHub Activity
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=david-kendrick&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=david-kendrick&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=david-kendrick&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub Streak" />
-</div>
-
----
-
 ## 📬 Connect
 
 <div align="center">
