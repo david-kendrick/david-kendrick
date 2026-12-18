@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="How I Build workflow diagram">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#121820" />
+    </linearGradient>
+    <linearGradient id="nodeFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c232d" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <linearGradient id="accentFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b2d45" />
+      <stop offset="100%" stop-color="#132235" />
+    </linearGradient>
+    <linearGradient id="shipFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#172d24" />
+      <stop offset="100%" stop-color="#10211a" />
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#58a6ff" />
+    </marker>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 700;
+        fill: #f0f6fc;
+      }
+      .sub {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 400;
+        fill: #8b949e;
+      }
+      .tag {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+        font-size: 9.5px;
+        font-weight: 600;
+        letter-spacing: 0.6px;
+        fill: #58a6ff;
+      }
+      .tag-green {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+        font-size: 9.5px;
+        font-weight: 600;
+        letter-spacing: 0.6px;
+        fill: #3fb950;
+      }
+      .edge {
+        fill: none;
+        stroke: #58a6ff;
+        stroke-width: 2;
+        stroke-opacity: 0.85;
+        marker-end: url(#arrow);
+      }
+    </style>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="1" y="1" width="998" height="258" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Connectors -->
+  <path class="edge" d="M 169 130 L 196 130" />
+  <path class="edge" d="M 374 130 C 392 130, 390 74, 408 74" />
+  <path class="edge" d="M 374 130 C 392 130, 390 186, 408 186" />
+  <path class="edge" d="M 596 74 C 614 74, 612 130, 630 130" />
+  <path class="edge" d="M 596 186 C 614 186, 612 130, 630 130" />
+  <path class="edge" d="M 788 130 L 814 130" />
+
+  <!-- Node 1: Real Workflow -->
+  <rect x="24" y="88" width="145" height="84" rx="10" fill="url(#nodeFill)" stroke="#30363d" stroke-width="1.5" />
+  <text x="96.5" y="112" text-anchor="middle" class="tag">01 · INPUT</text>
+  <text x="96.5" y="133" text-anchor="middle" class="title">Real Workflow</text>
+  <text x="96.5" y="151" text-anchor="middle" class="sub">or Problem</text>
+
+  <!-- Node 2: Hermes Agent Harness -->
+  <rect x="200" y="88" width="174" height="84" rx="10" fill="url(#accentFill)" stroke="#1f6feb" stroke-width="1.5" />
+  <text x="287" y="112" text-anchor="middle" class="tag">02 · ORCHESTRATE</text>
+  <text x="287" y="133" text-anchor="middle" class="title">Hermes Agent Harness</text>
+  <text x="287" y="151" text-anchor="middle" class="sub">Profiles &amp; Model Routing</text>
+
+  <!-- Node 3a: Structured APIs & Obsidian -->
+  <rect x="410" y="32" width="186" height="84" rx="10" fill="url(#nodeFill)" stroke="#30363d" stroke-width="1.5" />
+  <text x="503" y="56" text-anchor="middle" class="tag">03A · CONTEXT</text>
+  <text x="503" y="77" text-anchor="middle" class="title">Structured APIs</text>
+  <text x="503" y="95" text-anchor="middle" class="sub">&amp; Obsidian Memory</text>
+
+  <!-- Node 3b: Local / Hosted LLMs -->
+  <rect x="410" y="144" width="186" height="84" rx="10" fill="url(#nodeFill)" stroke="#30363d" stroke-width="1.5" />
+  <text x="503" y="168" text-anchor="middle" class="tag">03B · INFERENCE</text>
+  <text x="503" y="189" text-anchor="middle" class="title">Local / Hosted LLMs</text>
+  <text x="503" y="207" text-anchor="middle" class="sub">Ollama · MLX · oMLX</text>
+
+  <!-- Node 4: Review Gate -->
+  <rect x="634" y="88" width="154" height="84" rx="10" fill="url(#accentFill)" stroke="#1f6feb" stroke-width="1.5" />
+  <text x="711" y="112" text-anchor="middle" class="tag">04 · VERIFY</text>
+  <text x="711" y="133" text-anchor="middle" class="title">Review Gate</text>
+  <text x="711" y="151" text-anchor="middle" class="sub">&amp; Audit Trail</text>
+
+  <!-- Node 5: Shipped Software -->
+  <rect x="818" y="88" width="158" height="84" rx="10" fill="url(#shipFill)" stroke="#238636" stroke-width="1.5" />
+  <text x="897" y="112" text-anchor="middle" class="tag-green">05 · OUTPUT</text>
+  <text x="897" y="133" text-anchor="middle" class="title">Shipped Software</text>
+  <text x="897" y="151" text-anchor="middle" class="sub">FastAPI · SQLite · HTMX</text>
+</svg>
