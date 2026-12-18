@@ -57,15 +57,9 @@
 
 ## 🔄 How I Build
 
-```mermaid
-flowchart LR
-    A[Real Workflow<br/>or Problem] --> B[Hermes Agent Harness<br/>Profiles & Model Routing]
-    B --> C[Structured APIs<br/>& Obsidian Memory]
-    B --> D[Local / Hosted LLMs<br/>Ollama · MLX · oMLX]
-    C --> E[Review Gate<br/>& Audit Trail]
-    D --> E
-    E --> F[Shipped Software<br/>FastAPI · SQLite · HTMX]
-```
+<p align="center">
+  <img src="./assets/how-i-build.svg" width="100%" alt="How I Build workflow diagram" />
+</p>
 
 ---
 
